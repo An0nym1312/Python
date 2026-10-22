@@ -1,2 +1,2 @@
-# Phython
+# Python
 my School Python Programs
