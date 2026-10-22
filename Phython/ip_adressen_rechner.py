@@ -242,7 +242,7 @@ def berechne_vlsm():
         except ValueError as error:
             print(f"Fehler: {error}")
 
-    print("\nMöchtest du die Host-Anzahlen einzeln eingeben oder als Liste?\n1) Einzel eingeben\n2) Liste eingeben")
+    print("\nMöchtest du die Host-Anzahlen einzeln eingeben oder als Liste?\n(Bitte an Broadcast-Adresse, Gateway und Netzwerk denken)\n1) Einzel eingeben\n2) Liste eingeben")
     while True:
         try:
             mode = input("Deine Wahl: ").strip()
