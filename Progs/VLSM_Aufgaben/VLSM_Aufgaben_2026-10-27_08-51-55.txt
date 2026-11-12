@@ -1,0 +1,46 @@
+VLSM-Aufgabensammlung
+================================================================================
+
+Erstellt am: 27.10.2026 08:51:55
+
+Aufgabe 1
+------------------------------------------------------------
+VLSM-Aufgabe
+============================================================
+Basisnetz: 172.30.0.0/22
+Anzahl der benötigten Subnetze: 5
+Erforderliche Hosts pro Subnetz:
+  1. 137 Hosts
+  2. 169 Hosts
+  3. 85 Hosts
+  4. 59 Hosts
+  5. 87 Hosts
+
+Aufgabe: 
+- Teile das Basisnetz mit VLSM so auf, dass jedes Subnetz genau genug Adressen für die angegebenen Hosts bekommt.
+- Gib für jedes Subnetz die passende CIDR-Notation, das Netzwerk, den Broadcast und den nutzbaren Bereich an.
+- Nutze die Reihenfolge von den größten zu den kleinsten Anforderungen.
+============================================================
+
+Lösungsplatz: 
+------------------------------------------------------------
+
+Aufgabe 2
+------------------------------------------------------------
+VLSM-Aufgabe
+============================================================
+Basisnetz: 172.64.0.0/22
+Anzahl der benötigten Subnetze: 3
+Erforderliche Hosts pro Subnetz:
+  1. 44 Hosts
+  2. 66 Hosts
+  3. 96 Hosts
+
+Aufgabe: 
+- Teile das Basisnetz mit VLSM so auf, dass jedes Subnetz genau genug Adressen für die angegebenen Hosts bekommt.
+- Gib für jedes Subnetz die passende CIDR-Notation, das Netzwerk, den Broadcast und den nutzbaren Bereich an.
+- Nutze die Reihenfolge von den größten zu den kleinsten Anforderungen.
+============================================================
+
+Lösungsplatz: 
+------------------------------------------------------------

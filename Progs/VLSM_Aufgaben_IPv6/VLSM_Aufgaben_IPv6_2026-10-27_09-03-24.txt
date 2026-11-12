@@ -1,0 +1,47 @@
+IPv6-VLSM-Aufgabensammlung
+================================================================================
+
+Erstellt am: 27.10.2026 09:03:24
+
+Aufgabe 1
+------------------------------------------------------------
+IPv6-VLSM-Aufgabe
+================================================================================
+Basisnetz: 2001:db8:20::/49
+Anzahl der benötigten Subnetze: 4
+Erforderliche Adressen pro Subnetz:
+  1. 189195 Adressen
+  2. 11154 Adressen
+  3. 70357 Adressen
+  4. 177273 Adressen
+
+Aufgabe:
+- Teile das Basisnetz für IPv6 mit VLSM so auf, dass jedes Subnetz genügend Adressen für die benötigte Anzahl bekommt.
+- Gib für jedes Subnetz die passende Präfixlänge, das Netzwerk und den nutzbaren Bereich an.
+- Es gibt kein Broadcast wie bei IPv4. Nutze stattdessen das Subnetz und die letzten/nutzbaren Adressen.
+================================================================================
+
+Lösungsplatz:
+------------------------------------------------------------
+
+Aufgabe 2
+------------------------------------------------------------
+IPv6-VLSM-Aufgabe
+================================================================================
+Basisnetz: 2001:db8:20::/58
+Anzahl der benötigten Subnetze: 5
+Erforderliche Adressen pro Subnetz:
+  1. 74259 Adressen
+  2. 195724 Adressen
+  3. 156681 Adressen
+  4. 80213 Adressen
+  5. 56104 Adressen
+
+Aufgabe:
+- Teile das Basisnetz für IPv6 mit VLSM so auf, dass jedes Subnetz genügend Adressen für die benötigte Anzahl bekommt.
+- Gib für jedes Subnetz die passende Präfixlänge, das Netzwerk und den nutzbaren Bereich an.
+- Es gibt kein Broadcast wie bei IPv4. Nutze stattdessen das Subnetz und die letzten/nutzbaren Adressen.
+================================================================================
+
+Lösungsplatz:
+------------------------------------------------------------

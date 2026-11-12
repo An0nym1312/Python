@@ -1,0 +1,1 @@
+PC1=str(input("Bitte geben sie die MAC-Adresse ein: "))
