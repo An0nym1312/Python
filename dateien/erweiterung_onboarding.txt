@@ -1,0 +1,1 @@
++ "Raum:" + '\n' + "Telefonnummer:" + '\n' + "E-Mail-Adresse:" + '\n' + "IP-Adresse:" + '\n' + "MAC-Adresse:" + '\n' + "Switch-Port:" + '\n' + "Bemerkung:")
