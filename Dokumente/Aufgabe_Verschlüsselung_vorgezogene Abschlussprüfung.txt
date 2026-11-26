@@ -1,0 +1,15 @@
+AES 128 Sicher symetrisch AES - Advanced Encryption Standard,
+        bei der Verschlüsselungsmethode wird der zu verschlüssende Text in 10 Runden durch Substitution,
+        Austausch und Verwischung der Beziehungen zwischen Klar- und Geheimtext verschlüsselt.
+        Gilt heute noch als sicher.
+
+AES 256 Sicher symetrisch AES - Advanced Encryption Standard,
+        bei der Verschlüsselungsmethode wird der zu verschlüssende Text in 14 Runden durch Substitution,
+        Austausch und Verwischung der Beziehungen zwischen Klar- und Geheimtext verschlüsselt.
+        Gilt heute noch als sicher.
+
+MD5 Veraltete Hashfunktion.
+    MD5 ist eine veraltete Hashfunktion die aber nicht mehr als kollisionsresistent gilt.
+
+SHA256  Aktueller Banchenstandart
+        SHA256 ist eine moderne und vielverwendete Hashfunktion.
